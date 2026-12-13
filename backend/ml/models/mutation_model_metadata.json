@@ -1,0 +1,194 @@
+{
+  "model_type": "LogisticRegression Mutation Classifier",
+  "dataset_path": "data/processed/mutation_dataset.csv",
+  "dataset_rows": 600,
+  "num_claim_families": 150,
+  "class_distribution": {
+    "original": 150,
+    "context_removal": 150,
+    "exaggeration": 150,
+    "reversal": 150
+  },
+  "train_size": 480,
+  "test_size": 120,
+  "selected_hyperparameters": {
+    "C": 2.0,
+    "include_embedding_diffs": false
+  },
+  "classes": [
+    "original",
+    "context_removal",
+    "exaggeration",
+    "reversal"
+  ],
+  "baseline_train_metrics": {
+    "accuracy": 0.9083333333333333,
+    "macro_precision": 0.9100857629887955,
+    "macro_recall": 0.9083333333333333,
+    "macro_f1": 0.9057853114291804,
+    "weighted_f1": 0.9057853114291805,
+    "roc_auc_ovr": 0.989207175925926,
+    "confusion_matrix": [
+      [
+        116,
+        2,
+        1,
+        1
+      ],
+      [
+        1,
+        115,
+        0,
+        4
+      ],
+      [
+        0,
+        2,
+        116,
+        2
+      ],
+      [
+        6,
+        12,
+        13,
+        89
+      ]
+    ]
+  },
+  "baseline_test_metrics": {
+    "accuracy": 0.6916666666666667,
+    "macro_precision": 0.7204068420335287,
+    "macro_recall": 0.6916666666666667,
+    "macro_f1": 0.692042113290409,
+    "weighted_f1": 0.6920421132904091,
+    "roc_auc_ovr": 0.9201851851851852,
+    "confusion_matrix": [
+      [
+        19,
+        0,
+        7,
+        4
+      ],
+      [
+        0,
+        27,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        24,
+        4
+      ],
+      [
+        2,
+        1,
+        14,
+        13
+      ]
+    ]
+  },
+  "cv_metrics": {
+    "accuracy": 0.8916666666666667,
+    "macro_precision": 0.8924461299608724,
+    "macro_recall": 0.8916666666666666,
+    "macro_f1": 0.8920049970243793,
+    "weighted_f1": 0.8920049970243792,
+    "roc_auc_ovr": 0.9763310185185186,
+    "confusion_matrix": [
+      [
+        110,
+        0,
+        0,
+        10
+      ],
+      [
+        1,
+        109,
+        3,
+        7
+      ],
+      [
+        0,
+        3,
+        110,
+        7
+      ],
+      [
+        7,
+        8,
+        6,
+        99
+      ]
+    ]
+  },
+  "improved_train_metrics": {
+    "accuracy": 0.99375,
+    "macro_precision": 0.993784435261708,
+    "macro_recall": 0.99375,
+    "macro_f1": 0.9937411375338517,
+    "weighted_f1": 0.9937411375338517,
+    "roc_auc_ovr": 0.9999594907407408,
+    "confusion_matrix": [
+      [
+        120,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        119,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        120,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        118
+      ]
+    ]
+  },
+  "improved_test_metrics": {
+    "accuracy": 0.8916666666666667,
+    "macro_precision": 0.8935908739249256,
+    "macro_recall": 0.8916666666666666,
+    "macro_f1": 0.8907178873007194,
+    "weighted_f1": 0.8907178873007193,
+    "roc_auc_ovr": 0.9781481481481481,
+    "confusion_matrix": [
+      [
+        28,
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        26,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        29,
+        0
+      ],
+      [
+        4,
+        0,
+        2,
+        24
+      ]
+    ]
+  }
+}
