@@ -1,0 +1,141 @@
+{
+  "model_type": "XGBClassifier (with SimpleImputer + monotonic behavioral constraints)",
+  "dataset_path": "data/processed/bot_dataset_enriched.csv",
+  "dataset_rows": 4465,
+  "class_distribution": {
+    "0": 3474,
+    "1": 991
+  },
+  "train_size": 3572,
+  "test_size": 893,
+  "scale_pos_weight": 3.5044136191677175,
+  "feature_columns": [
+    "statuses_count",
+    "followers_count",
+    "friends_count",
+    "followers_to_friends_ratio",
+    "avg_daily_posts",
+    "is_zero_followers",
+    "posts_per_follower",
+    "friends_per_follower",
+    "friends_per_day",
+    "followers_per_day"
+  ],
+  "feature_importances": {
+    "statuses_count": 0.29975277185440063,
+    "friends_per_day": 0.2541673183441162,
+    "friends_count": 0.1611766368150711,
+    "followers_per_day": 0.10037551075220108,
+    "avg_daily_posts": 0.07792899757623672,
+    "followers_count": 0.03952786326408386,
+    "posts_per_follower": 0.0346914567053318,
+    "followers_to_friends_ratio": 0.017758561298251152,
+    "is_zero_followers": 0.013593276031315327,
+    "friends_per_follower": 0.0010275718523189425
+  },
+  "baseline_train_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.9622060470324748,
+    "macro_f1": 0.9437248912501204,
+    "class_0_f1": 0.9759743726641751,
+    "class_1_precision": 0.9494535519125683,
+    "class_1_recall": 0.8764186633039092,
+    "class_1_f1": 0.9114754098360656,
+    "roc_auc": 0.9930171203863238,
+    "pr_auc": 0.9772918248880964,
+    "confusion_matrix": [
+      [
+        2742,
+        37
+      ],
+      [
+        98,
+        695
+      ]
+    ]
+  },
+  "baseline_test_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.9339305711086227,
+    "macro_f1": 0.8992355696316314,
+    "class_0_f1": 0.958362738179252,
+    "class_1_precision": 0.9064327485380117,
+    "class_1_recall": 0.7828282828282829,
+    "class_1_f1": 0.8401084010840109,
+    "roc_auc": 0.9429474602136472,
+    "pr_auc": 0.8920819689192402,
+    "confusion_matrix": [
+      [
+        679,
+        16
+      ],
+      [
+        43,
+        155
+      ]
+    ]
+  },
+  "cv_oof_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.9566069428891377,
+    "macro_f1": 0.938531499470147,
+    "class_0_f1": 0.9718642221818842,
+    "class_1_precision": 0.8788598574821853,
+    "class_1_recall": 0.9331651954602774,
+    "class_1_f1": 0.9051987767584098,
+    "roc_auc": 0.97664273621246,
+    "pr_auc": 0.962553041048061,
+    "confusion_matrix": [
+      [
+        2677,
+        102
+      ],
+      [
+        53,
+        740
+      ]
+    ]
+  },
+  "improved_train_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.9661254199328108,
+    "macro_f1": 0.9519321312102946,
+    "class_0_f1": 0.9780518773807364,
+    "class_1_precision": 0.9009546539379475,
+    "class_1_recall": 0.9520807061790668,
+    "class_1_f1": 0.9258123850398529,
+    "roc_auc": 0.9937794583498014,
+    "pr_auc": 0.9846323480412147,
+    "confusion_matrix": [
+      [
+        2696,
+        83
+      ],
+      [
+        38,
+        755
+      ]
+    ]
+  },
+  "improved_test_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.961926091825308,
+    "macro_f1": 0.9450385935440893,
+    "class_0_f1": 0.9755043227665706,
+    "class_1_precision": 0.91,
+    "class_1_recall": 0.9191919191919192,
+    "class_1_f1": 0.914572864321608,
+    "roc_auc": 0.9704999636654311,
+    "pr_auc": 0.9586336766475987,
+    "confusion_matrix": [
+      [
+        677,
+        18
+      ],
+      [
+        16,
+        182
+      ]
+    ]
+  }
+}
