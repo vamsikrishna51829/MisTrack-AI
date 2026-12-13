@@ -1,0 +1,66 @@
+{
+  "model_type": "Ridge Regression Pipeline",
+  "dataset_path": "data/processed/danger_score.csv",
+  "dataset_rows": 1000,
+  "train_size": 800,
+  "test_size": 200,
+  "feature_columns": [
+    "virality_prob",
+    "bot_percentage",
+    "mutation_severity",
+    "sentiment_extremity",
+    "reach_score"
+  ],
+  "selected_hyperparameters": {
+    "poly_degree": 2,
+    "alpha": 2.0
+  },
+  "intercept": 53.00606250000001,
+  "coefficients": {
+    "virality_prob": 8.272735718654387,
+    "bot_percentage": 6.9697090906367265,
+    "mutation_severity": 1.1624248953384229,
+    "sentiment_extremity": 4.329068697595096,
+    "reach_score": 1.8634804352235572,
+    "virality_prob^2": -0.07290344598991122,
+    "virality_prob bot_percentage": -0.14962519400492935,
+    "virality_prob mutation_severity": 0.438021348151995,
+    "virality_prob sentiment_extremity": 0.4024360506786995,
+    "virality_prob reach_score": 0.312208500512573,
+    "bot_percentage^2": -1.3025537668815734,
+    "bot_percentage mutation_severity": -0.7560430032392182,
+    "bot_percentage sentiment_extremity": -1.1628324637898855,
+    "bot_percentage reach_score": 0.4151399766305963,
+    "mutation_severity^2": 1.7079603047957679,
+    "mutation_severity sentiment_extremity": 0.08315826259347467,
+    "mutation_severity reach_score": 0.4928655100776434,
+    "sentiment_extremity^2": 0.538736190630788,
+    "sentiment_extremity reach_score": 0.23695683328380848,
+    "reach_score^2": 4.76905990118083
+  },
+  "baseline_train_metrics": {
+    "mae": 4.2233033352797795,
+    "rmse": 5.302774577167259,
+    "r2": 0.8668211360318292
+  },
+  "baseline_test_metrics": {
+    "mae": 3.8730339381184513,
+    "rmse": 4.845006730179147,
+    "r2": 0.8913760980168757
+  },
+  "cv_metrics": {
+    "mae": 4.197690408016894,
+    "rmse": 5.288092697227357,
+    "r2": 0.8675575841703833
+  },
+  "improved_train_metrics": {
+    "mae": 4.095550047192191,
+    "rmse": 5.139685044593979,
+    "r2": 0.8748871295307765
+  },
+  "improved_test_metrics": {
+    "mae": 3.825094039039635,
+    "rmse": 4.789053976340763,
+    "r2": 0.8938705059258104
+  }
+}
