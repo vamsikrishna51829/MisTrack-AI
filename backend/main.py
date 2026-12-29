@@ -17,6 +17,8 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 import joblib
 
+from backend.api.routes import router as api_router
+
 from backend.ml.models.danger_score import DEFAULT_MODEL_PATH as DANGER_MODEL_PATH
 from backend.ml.models.mutation_model import DEFAULT_MODEL_PATH as MUTATION_MODEL_PATH
 from backend.ml.models.predict_bot import DEFAULT_MODEL_PATH as BOT_MODEL_PATH
@@ -87,6 +89,8 @@ app.add_middleware(
     allow_methods=["GET", "POST", "OPTIONS"],
     allow_headers=["*"],
 )
+
+app.include_router(api_router)
 
 
 @app.get("/", tags=["System"])
